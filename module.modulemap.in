@@ -1,0 +1,13 @@
+module libctranslate2 {
+    requires cplusplus
+
+    header "ctranslate2/translator.h"
+    header "ctranslate2/translation.h"
+    header "ctranslate2/generation.h"
+    header "ctranslate2/buffered_translation_wrapper.h"
+
+    link "c++"
+    link framework "Accelerate"
+
+    export *
+}

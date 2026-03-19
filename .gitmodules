@@ -1,0 +1,6 @@
+[submodule "third-party/ios-cmake"]
+	path = third-party/ios-cmake
+	url = https://github.com/leetal/ios-cmake
+[submodule "third-party/CTranslate2"]
+	path = third-party/CTranslate2
+	url = https://github.com/OpenNMT/CTranslate2.git
